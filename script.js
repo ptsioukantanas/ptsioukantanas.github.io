@@ -68,4 +68,4 @@ async function loadRepos() {
     $("status").textContent = "Couldn’t load repos. Check your username, or try again in an hour.";
   }
 }
-loadRepos();
+//loadRepos();
