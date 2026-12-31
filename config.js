@@ -11,12 +11,12 @@ const CONFIG = {
       text: "What you worked on and what came of it." }
   ],
   email: "panagiotistsiouk@gmail.com",
-  resume: "resEN_PanagiotisTsioukantanas.pdf", // use "" to hide the button
+  resume: "resEN_PanagiotisTsioukantanas.pdf",
   links: [
     { label: "GitHub", url: "https://github.com/ptsioukantanas" },
     { label: "LinkedIn", url: "https://linkedin.com/in/panagiotis-tsioukantanas-27010b375" }
   ],
-  featured: [], // repo names in your order, or [] for the latest
+  featured: [],
   maxRepos: 6,
   hideForks: true
 };
