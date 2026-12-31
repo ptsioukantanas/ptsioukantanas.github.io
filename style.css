@@ -1,0 +1,50 @@
+:root {
+  --blue: #2f35d6;
+  --pink: #ff8fcf;
+  --lemon: #ffe14d;
+  --mint: #7ef0c1;
+  --ink: #17123a;
+  --paper: #fff;
+}
+* { box-sizing: border-box; margin: 0; }
+body {
+  font: 1.1rem/1.6 "Bricolage Grotesque", system-ui, sans-serif;
+  background: var(--blue);
+  color: var(--paper);
+}
+header, main, footer { max-width: 62rem; margin: auto; padding: 3rem 1.25rem; }
+h1 { font-size: clamp(3rem, 10vw, 7rem); line-height: .95; font-weight: 800; color: var(--lemon); }
+h2 { font-size: 2rem; line-height: 1.1; margin-bottom: 1rem; }
+#name { font-size: 1.5rem; margin-bottom: 1rem; }
+#skills { display: flex; flex-wrap: wrap; gap: .75rem; padding: 2rem 0 0; list-style: none; }
+#skills li {
+  background: var(--pink); color: var(--ink); font-weight: 800;
+  padding: .4rem 1.1rem; border-radius: 99px; border: 3px solid var(--paper);
+  rotate: -4deg; cursor: grab; touch-action: none; user-select: none; position: relative;
+}
+#skills li:nth-child(even) { background: var(--mint); rotate: 3deg; }
+.intro { display: grid; grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr)); gap: 2rem; margin-bottom: 4rem; }
+#doing { padding-left: 1.2rem; }
+#repos { display: grid; grid-template-columns: repeat(auto-fill, minmax(16rem, 1fr)); gap: 1.5rem; }
+
+/* Each repo is a floppy disk */
+.disk {
+  display: flex; flex-direction: column; min-height: 18rem;
+  padding: 0 1rem 1rem; background: var(--ink); color: var(--paper); text-decoration: none;
+  clip-path: polygon(0 0, 88% 0, 100% 10%, 100% 100%, 0 100%);
+  transition: translate .2s, rotate .2s;
+}
+.disk::before {
+  content: ""; width: 55%; height: 3.5rem; margin: 0 auto 1rem;
+  background: linear-gradient(90deg, #c9cbe0 60%, var(--ink) 60% 78%, #c9cbe0 78%);
+}
+.label { flex: 1; background: var(--lemon); color: var(--ink); padding: 1rem; overflow-wrap: anywhere; }
+.disk:nth-child(3n+2) .label { background: var(--pink); }
+.disk:nth-child(3n) .label { background: var(--mint); }
+.label h3 { font-size: 1.4rem; line-height: 1.15; margin-bottom: .5rem; }
+.disk small { padding-top: .75rem; }
+.disk:hover, .disk:focus-visible { translate: 0 -8px; rotate: -2deg; }
+a:focus-visible { outline: 4px solid var(--lemon); outline-offset: 4px; }
+nav { display: flex; flex-wrap: wrap; gap: 1.5rem; }
+nav a { color: var(--lemon); font-size: 1.5rem; }
+@media (prefers-reduced-motion: reduce) { .disk { transition: none; } }
