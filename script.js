@@ -78,5 +78,5 @@ icon.href = "data:image/svg+xml," + encodeURIComponent(
   `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
     <rect x="3" y="3" width="58" height="58" rx="12" fill="#0b1930" stroke="#6ff2d0" stroke-width="5"/>
     <text x="32" y="45" text-anchor="middle" font-family="monospace" font-size="38" fill="#6ff2d0">${"PT"}</text>
-  </png>`
+  </svg>`
 );
