@@ -13,13 +13,13 @@ $("name").textContent = CONFIG.name;
 $("headline").textContent = CONFIG.headline;
 $("about-text").textContent = CONFIG.about;
 CONFIG.skills.forEach(s => make("li", s, $("skills")));
-CONFIG.experience.forEach(job => {
+/*CONFIG.experience.forEach(job => {
   const box = make("div", "", $("experience"), "job");
   const title = make("h3", job.role + " ", box);
   make("span", "@ " + job.place, title);
   make("small", job.dates, box);
   make("p", job.text, box);
-});
+});*/
 CONFIG.links.forEach(l => make("a", l.label, $("social")).href = l.url);
 $("side-email").textContent = CONFIG.email;
 $("side-email").href = $("email").href = "mailto:" + CONFIG.email;
