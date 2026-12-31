@@ -2,7 +2,7 @@
 
 This is a personal website with information about who I am, what I do and the projects I’ve worked on.
 
-![Screenshot of my portfolio](screenshot.png)
+![Screenshot of my portfolio](Screenshot 2026-12-31 at 16-26-30 Panagiotis Tsioukantanas.png)
 
 **Live site:** https://ptsioukantanas.github.io
 
