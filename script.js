@@ -1,43 +1,46 @@
 const $ = id => document.getElementById(id);
-const make = (tag, text, parent) => {
+const make = (tag, text, parent, cls = "") => {
   const el = document.createElement(tag);
   el.textContent = text;
+  el.className = cls;
   parent.append(el);
   return el;
 };
 
 document.title = CONFIG.name;
-["name", "headline", "about"].forEach(k => $(k).textContent = CONFIG[k]);
-CONFIG.doing.forEach(t => make("li", t, $("doing")));
-CONFIG.links.forEach(l => make("a", l.label, $("links")).href = l.url);
-
-// Draggable skill stickers
-CONFIG.skills.forEach(skill => {
-  const el = make("li", skill, $("skills"));
-  let x = 0, y = 0, start;
-  el.onpointerdown = e => {
-    start = [e.clientX - x, e.clientY - y];
-    el.setPointerCapture(e.pointerId);
-  };
-  el.onpointermove = e => {
-    if (!start) return;
-    x = e.clientX - start[0];
-    y = e.clientY - start[1];
-    el.style.translate = `${x}px ${y}px`;
-  };
-  el.onpointerup = el.onpointercancel = () => start = null;
+$("logo").textContent = CONFIG.name[0];
+$("name").textContent = CONFIG.name;
+$("headline").textContent = CONFIG.headline;
+$("about-text").textContent = CONFIG.about;
+CONFIG.skills.forEach(s => make("li", s, $("skills")));
+CONFIG.experience.forEach(job => {
+  const box = make("div", "", $("experience"), "job");
+  const title = make("h3", job.role + " ", box);
+  make("span", "@ " + job.place, title);
+  make("small", job.dates, box);
+  make("p", job.text, box);
 });
+CONFIG.links.forEach(l => make("a", l.label, $("social")).href = l.url);
+$("side-email").textContent = CONFIG.email;
+$("side-email").href = $("email").href = "mailto:" + CONFIG.email;
+if (CONFIG.resume) $("resume").href = CONFIG.resume;
+else $("resume").hidden = true;
+$("all").href = `https://github.com/${CONFIG.username}?tab=repositories`;
+
+const folder = '<svg viewBox="0 0 24 20" aria-hidden="true"><path d="M2 18V2h7l2 3h9v3M2 18l4-10h17l-4 10z"/></svg>';
 
 function show(repos) {
   repos.forEach(r => {
-    const card = make("a", "", $("repos"));
-    card.className = "disk";
-    card.href = r.html_url;
-    const label = make("div", "", card);
-    label.className = "label";
-    make("h3", r.name, label);
-    make("p", r.description || "No description yet.", label);
-    make("small", `${r.language || "Mixed"}, ${r.stargazers_count} stars`, card);
+    const card = make("article", "", $("repos"), "card");
+    const top = make("div", "", card, "top");
+    top.innerHTML = folder;
+    make("a", "Code", top).href = r.html_url;
+    if (r.homepage && r.homepage.startsWith("http")) make("a", "Live site", top).href = r.homepage;
+    make("h3", r.name, card);
+    make("p", r.description || "No description yet.", card);
+    const tags = make("ul", "", card, "tags");
+    const list = r.topics?.length ? r.topics : [r.language].filter(Boolean);
+    list.forEach(t => make("li", t, tags));
   });
 }
 
@@ -46,7 +49,7 @@ async function loadRepos() {
   if (user === "your-username") {
     $("status").textContent = "Demo project. Add your username in config.js to see yours.";
     show([{ name: "example-project", description: "Your repo description appears here.",
-            language: "JavaScript", stargazers_count: 0, html_url: "https://github.com" }]);
+            topics: ["javascript", "css"], html_url: "https://github.com" }]);
     return;
   }
   try {
