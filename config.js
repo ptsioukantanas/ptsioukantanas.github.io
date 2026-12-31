@@ -18,7 +18,7 @@ const CONFIG = {
     { label: "LinkedIn", url: "https://linkedin.com/in/panagiotis-tsioukantanas-27010b375" }
   ],
   featured: [],           // repo names in your order, or [] for the latest
-  maxRepos: 2,
+  maxRepos: 6,
   hideForks: true
 };
 
