@@ -1,6 +1,6 @@
 # My Portfolio
 
-This is a personal website: who I am, what I do and the projects I’ve worked on.
+This is a personal website with information about who I am, what I do and the projects I’ve worked on.
 
 **Live site:** https://ptsioukantanas.github.io
 
