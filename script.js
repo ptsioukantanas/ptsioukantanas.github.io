@@ -46,7 +46,7 @@ function show(repos) {
 
 async function loadRepos() {
   const user = CONFIG.username;
-  if (user === "ptsioukantanas") {
+  if (user === "your-username") {
     $("status").textContent = "Demo project. Add your username in config.js to see yours.";
     show([{ name: "example-project", description: "Your repo description appears here.",
             topics: ["javascript", "css"], html_url: "https://github.com" }]);
