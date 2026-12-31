@@ -11,7 +11,7 @@ const CONFIG = {
       text: "What you worked on and what came of it." }
   ],
   email: "panagiotistsiouk@gmail.com",
-  resume: " ",
+  resume: "",
   links: [
     { label: "GitHub", url: "https://github.com/ptsioukantanas" },
     { label: "LinkedIn", url: "https://linkedin.com/in/panagiotis-tsioukantanas-27010b375" }
