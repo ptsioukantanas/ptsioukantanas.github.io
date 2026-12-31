@@ -2,6 +2,8 @@
 
 This is a personal website with information about who I am, what I do and the projects I’ve worked on.
 
+![Screenshot of my portfolio](screenshot.png)
+
 **Live site:** https://ptsioukantanas.github.io
 
 ## Features
