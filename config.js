@@ -15,7 +15,7 @@ const CONFIG = {
   resume: "resEN_PanagiotisTsioukantanas.pdf",   // upload this file too, or use "" to hide the button
   links: [
     { label: "GitHub", url: "https://github.com/ptsioukantanas" },
-    { label: "LinkedIn", url: "https://linkedin.com/in/panagiotis-tsioukantanas-27010b375/" }
+    { label: "LinkedIn", url: "https://linkedin.com/in/panagiotis-tsioukantanas-27010b375" }
   ],
   featured: [],           // repo names in your order, or [] for the latest
   maxRepos: 2,
