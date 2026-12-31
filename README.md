@@ -1,1 +1,24 @@
-# ptsioukantanas.github.io
+# My Portfolio
+
+This is a personal website: who I am, what I do and the projects I’ve worked on.
+
+**Live site:** https://ptsioukantanas.github.io
+
+## Features
+- About me and my interests
+- Project cards that link to my GitHub repositories
+- Works on desktop and mobile
+
+## Built with
+HTML, CSS, JavaScript, the GitHub API and GitHub Pages
+
+## Run it yourself
+1. Download or clone this repository.
+2. Edit `config.js` with your details.
+3. Open `index.html` in your browser.
+
+## Credits
+Design inspired by [Brittany Chiang’s portfolio](https://brittanychiang.com).
+
+## Contact
+panagiotistsiouk@gmail.com
