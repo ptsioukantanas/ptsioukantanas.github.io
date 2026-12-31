@@ -7,10 +7,10 @@ const CONFIG = {
           and signal processing, which I have further developed and applied through academic projects and my diploma thesis, focusing on the design and implementation of beamformers using \
           machine learning techniques.",
   skills: ["Python", "MATLAB", "R", "SQL", "HTML", "C", "Verilog", "Java"],
-  /*experience: [
+  experience: [
     { role: "Developer", place: "Company name", dates: "2024 to now",
       text: "What you worked on and what came of it." }
-  ],*/
+  ],
   email: "panagiotistsiouk@gmail.com",
   resume: "resEN_PanagiotisTsioukantanas.pdf",   // upload this file too, or use "" to hide the button
   links: [
