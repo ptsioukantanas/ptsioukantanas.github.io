@@ -2,7 +2,7 @@
 const CONFIG = {
   username: "ptsioukantanas",
   name: "Panagiotis Tsioukantanas",
-  headline: "I build odd and useful things.",
+  headline: "Electrical & Computer Engineer | Signal Processing, AI & Software Development",
   about: "Graduate of the Department of Electrical and Computer Engineering at the University of Thessaly. I have knowledge of programming, application development, computer networks, \
           and signal processing, which I have further developed and applied through academic projects and my diploma thesis, focusing on the design and implementation of beamformers using \
           machine learning techniques.",
