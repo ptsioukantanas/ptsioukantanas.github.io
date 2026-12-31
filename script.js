@@ -8,7 +8,7 @@ const make = (tag, text, parent, cls = "") => {
 };
 
 document.title = CONFIG.name;
-$("logo").textContent = CONFIG.name[0];
+$("logo").textContent = "PT";
 $("name").textContent = CONFIG.name;
 $("headline").textContent = CONFIG.headline;
 $("about-text").textContent = CONFIG.about;
